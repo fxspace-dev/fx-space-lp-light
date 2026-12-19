@@ -1,13 +1,13 @@
 {
   "pro_traders": 535,
-  "withdrawal_yen": 221010000,
-  "profit_yen": 526210000,
-  "prop_passed": 546,
+  "withdrawal_yen": 221020000,
+  "profit_yen": 528650000,
+  "prop_passed": 549,
   "source": {
     "pro": "🪐プロトレ：535人",
-    "withdrawal": "💰プロップ出金：＋￥2億2101万",
-    "profit": "💰利確額：＋￥5億2621万",
-    "passed": "⭐プロップ合格：546人"
+    "withdrawal": "💰プロップ出金：＋￥2億2102万",
+    "profit": "💰利確額：＋￥5億2865万",
+    "passed": "⭐プロップ合格：549人"
   },
-  "updated_at": "2026-12-18T03:40:02.465Z"
+  "updated_at": "2026-12-19T03:40:03.403Z"
 }
